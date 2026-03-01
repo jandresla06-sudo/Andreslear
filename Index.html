@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CV Profesional Corporativo</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Librerías -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- FORMULARIO -->
+    <div class="form">
+        <h2>Crear Curriculum</h2>
+
+        <label>Color Corporativo</label>
+        <input type="color" id="colorPicker" value="#1e3c72">
+
+        <input type="text" id="nombre" placeholder="Nombre Completo">
+        <input type="text" id="profesion" placeholder="Profesión">
+        <input type="email" id="correo" placeholder="Correo">
+        <input type="text" id="telefono" placeholder="Teléfono">
+
+        <textarea id="perfil" placeholder="Perfil Profesional"></textarea>
+        <textarea id="educacion" placeholder="Educación"></textarea>
+        <textarea id="experiencia" placeholder="Experiencia Laboral"></textarea>
+        <textarea id="habilidades" placeholder="Habilidades separadas por coma"></textarea>
+
+        <textarea id="refPersonal" placeholder="Referencias Personales"></textarea>
+        <textarea id="refLaboral" placeholder="Referencias Laborales"></textarea>
+
+        <button onclick="generarPDF()">Descargar PDF</button>
+    </div>
+
+    <!-- PREVIEW -->
+    <div class="preview" id="cvPreview">
+
+        <div class="left" id="sidebar">
+            <h1 id="prevNombre">Tu Nombre</h1>
+            <h3 id="prevProfesion"></h3>
+
+            <p><strong>Email:</strong> <span id="prevCorreo"></span></p>
+            <p><strong>Teléfono:</strong> <span id="prevTelefono"></span></p>
+
+            <h4>Habilidades</h4>
+            <ul id="prevHabilidades"></ul>
+        </div>
+
+        <div class="right">
+            <h2>Perfil</h2>
+            <p id="prevPerfil"></p>
+
+            <h2>Educación</h2>
+            <p id="prevEducacion"></p>
+
+            <h2>Experiencia</h2>
+            <p id="prevExperiencia"></p>
+
+            <h2>Referencias Personales</h2>
+            <p id="prevRefPersonal"></p>
+
+            <h2>Referencias Laborales</h2>
+            <p id="prevRefLaboral"></p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="function.js"></script>
+</body>
+</html>

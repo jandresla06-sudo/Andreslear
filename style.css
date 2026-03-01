@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+}
+
+.form {
+    width: 35%;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    height: 70px;
+    resize: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #1e3c72;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* CV PREVIEW */
+.preview {
+    width: 65%;
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.left {
+    width: 35%;
+    background: #1e3c72;
+    color: white;
+    padding: 20px;
+}
+
+.right {
+    width: 65%;
+    padding: 25px;
+}
+
+.right h2 {
+    border-bottom: 2px solid #1e3c72;
+    padding-bottom: 5px;
+}
